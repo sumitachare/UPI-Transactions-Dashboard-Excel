@@ -46,10 +46,10 @@ The dashboard includes interactive Excel slicers that allow users to explore tra
 
 Available filters:
 
-📍 State
-👤 Gender
-🏷️ Merchant Category
-🏪 Merchant Name
+- 📍 State
+- 👤 Gender
+- 🏷️ Merchant Category
+- 🏪 Merchant Name
 These slicers provide a dynamic way to filter and analyze transaction information.
 
 # Project Objectives
@@ -61,19 +61,19 @@ These slicers provide a dynamic way to filter and analyze transaction informatio
 - Present complex transaction data through meaningful visualizations.
 
 # Learning Outcomes
-Through this project, I strengthened my understanding of:
-Excel-based data analysis
-KPI development and performance monitoring
-Pivot Tables and Pivot Charts
-Interactive dashboard development
-Data visualization and presentation
-Transforming raw data into meaningful insights
+- Through this project, I strengthened my understanding of:
+- Excel-based data analysis
+- KPI development and performance monitoring
+- Pivot Tables and Pivot Charts
+- Interactive dashboard development
+- Data visualization and presentation
+- Transforming raw data into meaningful insights
 
 # Future Improvements
-Add more advanced transaction analysis.
-Explore additional KPIs and business metrics.
-Improve dashboard interactivity.
-Extend the analysis with Power BI.
+- Add more advanced transaction analysis.
+- Explore additional KPIs and business metrics.
+- Improve dashboard interactivity.
+- Extend the analysis with Power BI.
 
 # Business Problem
 
