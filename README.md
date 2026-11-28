@@ -37,9 +37,9 @@ The primary objective is to transform raw transaction data into meaningful insig
 - Wallet Transfer
 
 ## 6. ⏰ Time-Based Analysis
-Transactions by Days and Hours
-Hourly Transaction Amount
-Day-wise and Hour-wise Transaction Heatmap
+- Transactions by Days and Hours
+- Hourly Transaction Amount
+- Day-wise and Hour-wise Transaction Heatmap
 
 # Interactive Filters
 The dashboard includes interactive Excel slicers that allow users to explore transaction data from different perspectives.
@@ -53,12 +53,12 @@ Available filters:
 These slicers provide a dynamic way to filter and analyze transaction information.
 
 # Project Objectives
-Analyze UPI transaction patterns and trends.
-Understand transaction distribution across different UPI applications.
-Compare transaction performance across banks and states.
-Identify transaction patterns based on days and hours.
-Develop an interactive dashboard for effective data exploration.
-Present complex transaction data through meaningful visualizations.
+- Analyze UPI transaction patterns and trends.
+- Understand transaction distribution across different UPI applications.
+- Compare transaction performance across banks and states.
+- Identify transaction patterns based on days and hours.
+- Develop an interactive dashboard for effective data exploration.
+- Present complex transaction data through meaningful visualizations.
 
 # Learning Outcomes
 Through this project, I strengthened my understanding of:
