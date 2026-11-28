@@ -5,6 +5,9 @@ This project showcases an interactive UPI Transactions Dashboard developed using
 The dashboard provides a comprehensive overview of UPI transaction performance through interactive filters, key performance indicators (KPIs), and data visualizations.
 The primary objective is to transform raw transaction data into meaningful insights and present them through an intuitive and user-friendly dashboard.
 
+# Dashboard Preview
+
+
 # Key Features
 ## 1. 📈 KPI Overview
 - Total Transactions
