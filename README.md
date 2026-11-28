@@ -7,7 +7,7 @@ The primary objective is to transform raw transaction data into meaningful insig
 
 # Key Features
 ## 1. 📈 KPI Overview
-Total Transactions
+- Total Transactions
 Total Transaction Amount
 Total Cashback
 Transaction Success Rate
