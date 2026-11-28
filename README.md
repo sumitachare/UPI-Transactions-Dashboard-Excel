@@ -80,7 +80,7 @@ These slicers provide a dynamic way to filter and analyze transaction informatio
 A digital payments team wants a quick view of how UPI is being used: which apps, banks and states drive the volume, when users transact, and where failures and fraud risk appear.
 
 # Project at a Glance
-Tools	Microsoft Excel (Advanced Excel)
-Techniques	Pivot Tables, Slicers, GETPIVOTDATA, TEXT / HOUR formulas, Map Chart, Conditional Formatting
-Data size	5,02,887 rows × 22 columns
-Output	Interactive dashboard with 5 KPI cards, 8 visuals and a 4-slicer filter panel
+- Tools	Microsoft Excel (Advanced Excel)
+- Techniques	Pivot Tables, Slicers, GETPIVOTDATA, TEXT / HOUR formulas, Map Chart, Conditional Formatting
+- Data size	5,02,887 rows × 22 columns
+- Output	Interactive dashboard with 5 KPI cards, 8 visuals and a 4-slicer filter panel
