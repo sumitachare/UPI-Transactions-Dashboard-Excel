@@ -8,33 +8,33 @@ The primary objective is to transform raw transaction data into meaningful insig
 # Key Features
 ## 1. 📈 KPI Overview
 - Total Transactions
-Total Transaction Amount
-Total Cashback
-Transaction Success Rate
-Suspected Fraud Transactions
+- Total Transaction Amount
+- Total Cashback
+- Transaction Success Rate
+- Suspected Fraud Transactions
 
 ## 2. 💰 Transaction Analysis
-Daily Transaction Amount Trends
-Transactions by UPI Application
-Transaction Status Distribution
+- Daily Transaction Amount Trends
+- Transactions by UPI Application
+- Transaction Status Distribution
 
 ## 3. In Geographical Analysis
-State-wise Transaction Amount
-Comparison of transaction performance across Indian states
-Visual geographical representation of transaction distribution
+- State-wise Transaction Amount
+- Comparison of transaction performance across Indian states
+- Visual geographical representation of transaction distribution
 
 ## 4. 🏦 Banking Analysis
-Transaction Amount by Bank
-Bank-wise transaction performance comparison
+- Transaction Amount by Bank
+- Bank-wise transaction performance comparison
 
 ## 5. 🛒 Transaction Type Analysis
-Person-to-Merchant (P2M)
-Person-to-Person (P2P)
-Bill Payments
-Online Shopping
-Recharge
-Subscription
-Wallet Transfer
+- Person-to-Merchant (P2M)
+- Person-to-Person (P2P)
+- Bill Payments
+- Online Shopping
+- Recharge
+- Subscription
+- Wallet Transfer
 
 ## 6. ⏰ Time-Based Analysis
 Transactions by Days and Hours
