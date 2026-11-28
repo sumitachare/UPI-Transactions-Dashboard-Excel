@@ -7,7 +7,6 @@ The primary objective is to transform raw transaction data into meaningful insig
 
 # Dashboard Preview
 
-
 # Key Features
 ## 1. 📈 KPI Overview
 - Total Transactions
